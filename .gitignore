@@ -1,0 +1,6 @@
+# Credenciales y archivos sensibles
+*.pem
+*.env
+wp-config.php
+.aws/
+*.log
